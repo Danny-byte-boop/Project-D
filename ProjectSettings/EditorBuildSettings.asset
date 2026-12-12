@@ -21,6 +21,9 @@ EditorBuildSettings:
     path: Assets/Scenes/Controls Menu.unity
     guid: 665de0eac34b66640b261ac0d24e5c9e
   - enabled: 1
+    path: Assets/Scenes/Death Screen.unity
+    guid: cdfea7eb3e8a5f94bb1979a0084dd55a
+  - enabled: 1
     path: Assets/Scenes/End Credits.unity
     guid: 71c1c610e4c75a84d85f75df5f97e20d
   m_configObjects:

@@ -5,7 +5,7 @@ public class MainMenuButtonsManagement : MonoBehaviour
     //StartGame() is for when you hit the ready button; it automatically starts the game.
     public void StartGame()
     {
-        SceneManager.LoadSceneAsync("Sound Effect Level");
+        SceneManager.LoadSceneAsync("SoundEffectLevel");
     }
     //This instance of BackButton() method brings you back to the Main Menu.
     public void BackButton()

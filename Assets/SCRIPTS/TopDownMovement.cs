@@ -36,6 +36,7 @@ public class TopDownMovement : MonoBehaviour
     public bool IsHopping { get; private set; }
 
     Rigidbody2D rb;
+    PlayerHealth playerHealth;
     Animator anim;
     InputAction moveAction;
     InputAction rollAction;
@@ -51,6 +52,7 @@ public class TopDownMovement : MonoBehaviour
 
     void Awake()
     {
+        playerHealth = GetComponent<PlayerHealth>();
         rb = GetComponent<Rigidbody2D>();
         rb.gravityScale = 0f;        // top-down: nothing falls
         rb.freezeRotation = true;    // don't tip over when bumping into things
@@ -164,6 +166,8 @@ public class TopDownMovement : MonoBehaviour
         rollDirection = moveInput.sqrMagnitude > 0.01f ? moveInput.normalized : lastDirection;
         IsRolling = true;
         rollTimer = rollDuration;
+
+        if (playerHealth != null) playerHealth.ExtinguishFire();
 
         anim.SetBool("IsRolling", true);
         anim.SetTrigger("Roll");
