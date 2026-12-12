@@ -129,7 +129,7 @@ ScriptedImporter:
   animatedSpriteImportData:
   - name: Zero_Hearts
     originalName: 
-    pivot: {x: 0.77500004, y: -6}
+    pivot: {x: 0.7619048, y: -4.818182}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -137,8 +137,8 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 4
-      width: 40
-      height: 9
+      width: 42
+      height: 11
     spriteID: 1c485d6989623f64388f50d6c24be124
     spriteBone: []
     spriteOutline: []
@@ -167,10 +167,10 @@ ScriptedImporter:
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
-        x: 1
-        y: 54
-        width: 40
-        height: 9
+        x: 0
+        y: 53
+        width: 42
+        height: 11
       spriteId: 1c485d6989623f64388f50d6c24be124
     linkedCells: []
     tileCells: []

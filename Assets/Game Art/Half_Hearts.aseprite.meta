@@ -129,7 +129,7 @@ ScriptedImporter:
   animatedSpriteImportData:
   - name: Half_Hearts
     originalName: 
-    pivot: {x: 0.77500004, y: -6}
+    pivot: {x: 0.75609756, y: -4.818182}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
     customData: 
@@ -137,8 +137,8 @@ ScriptedImporter:
       serializedVersion: 2
       x: 4
       y: 4
-      width: 40
-      height: 9
+      width: 41
+      height: 11
     spriteID: 1305fa7bae37e024f9513f39d8d413a4
     spriteBone: []
     spriteOutline: []
@@ -168,9 +168,9 @@ ScriptedImporter:
       additiveSortOrder: 0
       cellRect:
         x: 1
-        y: 54
-        width: 40
-        height: 9
+        y: 53
+        width: 41
+        height: 11
       spriteId: 1305fa7bae37e024f9513f39d8d413a4
     linkedCells: []
     tileCells: []

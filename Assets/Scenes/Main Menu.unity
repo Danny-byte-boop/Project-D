@@ -589,6 +589,7 @@ GameObject:
   - component: {fileID: 519420031}
   - component: {fileID: 519420029}
   - component: {fileID: 519420030}
+  - component: {fileID: 519420033}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -714,6 +715,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &519420033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 956fdcae1db564041b75212e130019e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MainMenuButtonsManagement
 --- !u!1 &524739566
 GameObject:
   m_ObjectHideFlags: 0
@@ -851,11 +864,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   mainMenuMusic: {fileID: 8300000, guid: 30e95e0aa4e34ab4697d2e6a09bf85bd, type: 3}
-  controlsMenuMusic: {fileID: 0}
-  endCreditsMenuMusic: {fileID: 0}
-  soundEffectsLevelMusic: {fileID: 0}
-  thePlotMusic: {fileID: 0}
-  optionsMenuMusic: {fileID: 0}
+  controlsMenuMusic: {fileID: 8300000, guid: 30e95e0aa4e34ab4697d2e6a09bf85bd, type: 3}
+  endCreditsMenuMusic: {fileID: 8300000, guid: ecf65a6af7d75124fabb0ec592bb65ce, type: 3}
+  soundEffectsLevelMusic: {fileID: 8300000, guid: ecf65a6af7d75124fabb0ec592bb65ce, type: 3}
+  thePlotMusic: {fileID: 8300000, guid: 30e95e0aa4e34ab4697d2e6a09bf85bd, type: 3}
+  optionsMenuMusic: {fileID: 8300000, guid: 30e95e0aa4e34ab4697d2e6a09bf85bd, type: 3}
 --- !u!4 &524739570
 Transform:
   m_ObjectHideFlags: 0
@@ -1309,7 +1322,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 954878389}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 519420033}
+        m_TargetAssemblyTypeName: MainMenuButtonsManagement, Assembly-CSharp
+        m_MethodName: ControlsButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &954878389
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1430,7 +1455,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1152889085}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 519420033}
+        m_TargetAssemblyTypeName: MainMenuButtonsManagement, Assembly-CSharp
+        m_MethodName: StartGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1152889085
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1551,7 +1588,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1273089814}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 519420033}
+        m_TargetAssemblyTypeName: MainMenuButtonsManagement, Assembly-CSharp
+        m_MethodName: EndCreditsButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1273089814
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1748,7 +1797,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1439731496}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 519420033}
+        m_TargetAssemblyTypeName: MainMenuButtonsManagement, Assembly-CSharp
+        m_MethodName: ThePlotButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1439731496
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1869,7 +1930,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1741138817}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 519420033}
+        m_TargetAssemblyTypeName: MainMenuButtonsManagement, Assembly-CSharp
+        m_MethodName: OptionsButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1741138817
 MonoBehaviour:
   m_ObjectHideFlags: 0

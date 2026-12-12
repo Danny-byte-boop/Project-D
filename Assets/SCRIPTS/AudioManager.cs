@@ -31,6 +31,8 @@ public class AudioManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
 
         audioSource = GetComponent<AudioSource>();
+        AudioListener.volume = PlayerPrefs.GetFloat("MasterVolume", 1f);
+        audioSource.volume = PlayerPrefs.GetFloat("MusicVolume", 1f);
         audioSource.loop = true;
 
         SceneManager.sceneLoaded += OnSceneLoaded;
@@ -55,7 +57,7 @@ public class AudioManager : MonoBehaviour
                 ChangeClip(thePlotMusic);
                 break;
 
-            case "Sound Effect Level":
+            case "SoundEffectLevel":
                 ChangeClip(soundEffectsLevelMusic);
                 break;
             case "Options Menu":
@@ -79,6 +81,10 @@ public class AudioManager : MonoBehaviour
             audioSource.clip = clip;
             audioSource.Play();
         }
+    }
+    public void SetMusicVolume(float value)
+    {
+        audioSource.volume = value;
     }
     //OnDestroy() makes it so the audioClip gets "destroyed" or stops playing entirely so that the new one can play.
     //This ensures seamless transitions between the different scenes in STRANDED TOGETHER.
